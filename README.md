@@ -4,17 +4,13 @@
 |---|---|---|---|---|
 
 <br/>
+<img width="1953" height="1079" alt="a" src="https://github.com/user-attachments/assets/183a2106-6db5-4f36-ac83-4fdca70b0806" />
 
-![Header Image](https://github.com/user-attachments/assets/78eb19dc-d693-4680-b397-638f366fe0a8)
-
-[![Steam](https://img.shields.io/badge/Steam-0d1117?style=for-the-badge&logo=steam&logoColor=white)](#) [![Telegram](https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=white)](#) [![Discord](https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=white)](#)
 
 I'm a Web Developer focused on **Front-End** development, **UI/UX** design, and building high-quality digital interfaces.  
 Currently studying at Rocketseat and Origamid and coursing software engenieering on **UCSAL**, with experience in **Figma**, **Tailwind CSS**, and **TypeScript**.
 
 <br/>
-
-|---|---|---|---|---|
 
 
 ![](https://github-readme-stats.shion.dev/api?username=1rody&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
