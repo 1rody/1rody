@@ -6,11 +6,11 @@
 <br/>
 <img width="1953" height="1079" alt="a" src="https://github.com/user-attachments/assets/183a2106-6db5-4f36-ac83-4fdca70b0806" />
 
-**EN**
+**EN**</br>
 I'm a Web Developer focused on **Front-End** development, **UI/UX** design.  
 Currently studying at Rocketseat and Origamid and coursing software engenieering on **UCSAL**, with experience in **Figma**, **Tailwind CSS**, and **TypeScript**.
-</br>
-**PT-BR**
+</br></br>
+**PT-BR**</br>
 Sou um desenvolvedor web, focado em desenvolvimento front-end, UI/UX design.
 Atualmente estudo na Rocketseat e Origamid, curso Engenharia de Software na universidade catolica de salvador (UCSAL), Experiencia em figma, tailwindCSS, typescript e java
 
