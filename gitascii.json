@@ -20362,7 +20362,7 @@
       "name": "Tech-stack Widget",
       "position": {
         "x": 16,
-        "y": 568
+        "y": 472
       },
       "size": {
         "width": 768,
@@ -20418,42 +20418,6 @@
       "locked": false,
       "visible": true,
       "zIndex": 6
-    },
-    {
-      "instanceId": "widget_dfd6e333-f8bc-4bec-aaf9-46a99a695c0c",
-      "widgetId": "social-media",
-      "name": "Social-media Widget",
-      "position": {
-        "x": 0,
-        "y": 440
-      },
-      "size": {
-        "width": 800,
-        "height": 120
-      },
-      "config": {
-        "selectedSocials": [
-          "github",
-          "linkedin",
-          "website",
-          "discord",
-          "email"
-        ],
-        "socialUrls": {
-          "github": "https://github.com/1rody",
-          "instagram": "https://www.instagram.com/1r0_dy/",
-          "linkedin": "https://www.linkedin.com/in/rodolfo-falc%C3%A3o-03b27a379/",
-          "website": "https://www.tody.city",
-          "twitter": "https://x.com/1R0_DY",
-          "discord": "https://discord.gg/1ro_dy",
-          "email": "mailto:comercial.rodolfo@proton.me"
-        },
-        "badgeStyle": "for-the-badge",
-        "showTitle": true
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 8
     }
   ],
   "globalStyles": {
@@ -20470,7 +20434,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1795999628484_vfvci",
-    "updatedAt": "2026-11-30T00:47:10.706Z"
+    "revision": "rev_1795999713996_kqbws",
+    "updatedAt": "2026-11-30T00:48:35.980Z"
   }
 }
