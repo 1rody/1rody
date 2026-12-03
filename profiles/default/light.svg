@@ -120,7 +120,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 183.30962485334572;
+        stroke-dashoffset: 183.17631292995702;
       }
     }
   
@@ -147,7 +147,7 @@
 </style>
 <svg fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="descId" x="16" y="16" width="366" height="178" preserveAspectRatio="xMinYMin meet" viewBox="0 0 467 195">
         <title id="titleId">Rody's GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 11, Total Commits in 2026 : 345, Total PRs: 13, Total Issues: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 11, Total Commits in 2026 : 348, Total PRs: 13, Total Issues: 0, Contributed to (last year): 0</desc>
         
 
         
@@ -226,7 +226,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >345</text>
+      >348</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -326,7 +326,7 @@
                 <!-- Total Contributions big number -->
                 <g transform='translate(82.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#FEFEFE' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.6s'>
-                        443
+                        446
                     </text>
                 </g>
 
@@ -372,7 +372,7 @@
                 <!-- Current Streak big number -->
                 <g transform='translate(247.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#FEFEFE' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='animation: currstreak 0.6s linear forwards'>
-                        0
+                        1
                     </text>
                 </g>
 
@@ -1193,7 +1193,7 @@
       <rect class="" x="0" y="0" width="464" height="280" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#27272a">─</tspan><tspan fill="#ffffff"> 1rody@github </tspan><tspan fill="#27272a">─────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Uptime: </tspan><tspan fill="#3f3f46">................</tspan><tspan fill="#fafafa"> 3 years, 7 months, 5 days</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Uptime: </tspan><tspan fill="#3f3f46">................</tspan><tspan fill="#fafafa"> 3 years, 7 months, 6 days</tspan></text>
 <text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Location: </tspan><tspan fill="#3f3f46">..........................</tspan><tspan fill="#fafafa"> Salvador, BA </tspan></text>
 <text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Languages: </tspan><tspan fill="#3f3f46">...</tspan><tspan fill="#fafafa"> QML, Java, HTML, Svelte, TypeScript</tspan></text>
 <text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#27272a">─</tspan><tspan fill="#ffffff"> Contact </tspan><tspan fill="#27272a">──────────────────────────────────────────</tspan></text>
@@ -1201,7 +1201,7 @@
 <text x="12" y="136" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. GitHub: </tspan><tspan fill="#3f3f46">.........................</tspan><tspan fill="#fafafa"> github.com/1rody</tspan></text>
 <text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#27272a">─</tspan><tspan fill="#ffffff"> GitHub Stats </tspan><tspan fill="#27272a">─────────────────────────────────────</tspan></text>
 <text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Repos: </tspan><tspan fill="#3f3f46">............</tspan><tspan fill="#e4e4e7"> 15</tspan><tspan fill="#27272a"> | </tspan><tspan fill="#d4d4d8">. Stars: </tspan><tspan fill="#3f3f46">............</tspan><tspan fill="#e4e4e7"> 11</tspan></text>
-<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Commits: </tspan><tspan fill="#3f3f46">.........</tspan><tspan fill="#e4e4e7"> 370</tspan><tspan fill="#27272a"> | </tspan><tspan fill="#d4d4d8">. Followers: </tspan><tspan fill="#3f3f46">........</tspan><tspan fill="#e4e4e7"> 40</tspan></text>
+<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Commits: </tspan><tspan fill="#3f3f46">.........</tspan><tspan fill="#e4e4e7"> 373</tspan><tspan fill="#27272a"> | </tspan><tspan fill="#d4d4d8">. Followers: </tspan><tspan fill="#3f3f46">........</tspan><tspan fill="#e4e4e7"> 40</tspan></text>
   
     </g>
   
